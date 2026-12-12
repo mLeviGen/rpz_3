@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Трилатерація GPS</title><style>body{font:16px system-ui;margin:1.5rem auto;max-width:760px;padding:0 1rem;color:#172944}button,input{font:inherit;margin:.25rem;padding:.3rem .6rem}#graph svg{display:block;width:100%;height:auto}p{line-height:1.5}</style>
+<h1>GPS: положення двома методами</h1>
+<p>Локальний навчальний емулятор: <code>ws://localhost:21701</code>.</p>
+<label>Поріг розкиду, мс <input id="limit" type="number" min="1" max="2000" value="1000"></label>
+<button id="connect">Підключити емулятор</button><button id="stop">Зупинити</button>
+<p id="status" role="status">Підключення до емулятора…</p><p id="values"></p><p id="stats"></p><div id="graph"></div>
+<script type="module" src="ui.mjs"></script></html>
